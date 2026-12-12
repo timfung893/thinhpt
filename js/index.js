@@ -30,11 +30,11 @@ $(document).ready(() => {
       document.documentElement.scrollTop > 60
     ) {
       window.setTimeout(() => {
-        $(".bttop").css("display", "block");
+        $(".bttop").addClass("active");
       }, 300);
     } else {
       window.setTimeout(() => {
-        $(".bttop").css("display", "none");
+        $(".bttop").removeClass("active");
       }, 300);
     }
   }

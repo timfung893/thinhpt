@@ -15,7 +15,8 @@ header {
   background-size: cover;
 }
 
-.nav-res, .toggle {
+.nav-res,
+.toggle {
   display: none;
 }
 
@@ -71,7 +72,8 @@ header {
   display: none;
   width: 40px;
   height: 40px;
-  filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%) hue-rotate(135deg) brightness(111%) contrast(88%);
+  filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%)
+    hue-rotate(135deg) brightness(111%) contrast(88%);
 }
 
 .logo {
@@ -116,7 +118,7 @@ header {
   border-style: double double double none;
   font-size: 3rem;
   font-weight: 600;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
 }
 .aboutme__touch {
   font-size: 3rem;
@@ -193,6 +195,7 @@ header {
   outline: none;
   border: none;
   transition: 0.4s;
+  cursor: pointer;
 }
 .submit-link {
   text-decoration: none;
@@ -207,7 +210,8 @@ header {
   grid-template-columns: 1fr 1fr;
   color: white;
 }
-.contact-info, .contact-me {
+.contact-info,
+.contact-me {
   padding: 1rem 0;
   font-size: 1rem;
   text-align: center;
@@ -222,7 +226,8 @@ header {
   background-color: rgba(1, 92, 134, 0.5);
   border-right: 2px solid black;
 }
-.contact-info::before, .contact-info::after {
+.contact-info::before,
+.contact-info::after {
   content: "";
   display: table;
   clear: both;
@@ -230,7 +235,9 @@ header {
 .contact-info_no {
   padding: 5px;
 }
-.contact-info_no, .contact-info_mail, .contact-info_title {
+.contact-info_no,
+.contact-info_mail,
+.contact-info_title {
   margin-bottom: 0.2em;
 }
 .contact-me {
@@ -297,7 +304,7 @@ header {
     display: block;
   }
   .aboutme__title {
-    margin-bottom: 3rem;
+    margin-bottom: 1rem;
   }
   .aboutme-info {
     display: block;
@@ -349,12 +356,14 @@ header {
     background-size: 50px;
     background-position: center;
     cursor: pointer;
-    filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%) hue-rotate(135deg) brightness(111%) contrast(88%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%)
+      hue-rotate(135deg) brightness(111%) contrast(88%);
     z-index: 1000;
   }
   .toggle.active {
     background-image: url("../images/closepng.png");
-    filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%) hue-rotate(135deg) brightness(111%) contrast(88%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(2%) saturate(601%)
+      hue-rotate(135deg) brightness(111%) contrast(88%);
     background-repeat: no-repeat;
     background-size: 50px;
     background-position: center;

@@ -21,12 +21,12 @@ $(document).ready(() => {
     e.preventDefault();
 
     this.contact_number.value = Math.random() * 100000 | 0;
-    emailjs.sendForm('service_51t5vys', 'template_gwx08a8', this)
+    emailjs.sendForm('service_agkwbdn', 'template_gwx08a8', this)
       .then(function() {
-        console.log('SUCCESS!');
+        console.info('SUCCESS!');
         
       }, function(error) {
-        console.log('Failed to send email', error);
+        console.error('Failed to send email: ', error);
       });
   })
 
